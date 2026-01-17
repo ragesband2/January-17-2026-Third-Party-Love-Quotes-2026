@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third Party Love Quotes 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeIn 1s ease-in-out;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255, 105, 180, 0.7);
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #a8dadc;
+            font-style: italic;
+        }
+        
+        .table-container {
+            width: 100%;
+            max-width: 1200px;
+            overflow-x: auto;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        th {
+            background: rgba(255, 105, 180, 0.2);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .quote-text {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        
+        .quote-text:hover {
+            background: rgba(255, 105, 180, 0.2);
+            transform: translateX(5px);
+        }
+        
+        .quote-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+        }
+        
+        .quote-image:hover {
+            filter: hue-rotate(180deg) saturate(150%);
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.8), 0 0 40px rgba(255, 105, 180, 0.5);
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            margin-left: 10px;
+            font-size: 0.8rem;
+            padding: 3px 8px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .male-voice {
+            background: rgba(100, 149, 237, 0.3);
+        }
+        
+        .female-voice {
+            background: rgba(255, 105, 180, 0.3);
+        }
+        
+        .controls {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        button {
+            padding: 10px 20px;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            border: none;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(255, 105, 180, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(255, 105, 180, 0.8), 0 0 30px rgba(255, 105, 180, 0.6); }
+            100% { box-shadow: 0 0 5px rgba(255, 105, 180, 0.5); }
+        }
+        
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transform: translateX(200%);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .notification.show {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Third Party Love Quotes 2026</h1>
+        <p class="subtitle">Mga kasabihan para sa mga naghahanap ng pag-ibig sa labas ng relasyon</p>
+    </header>
+    
+    <div class="controls">
+        <button id="playAll">I-play Lahat (Babae)</button>
+        <button id="playAllMale">I-play Lahat (Lalaki)</button>
+        <button id="stopAll">Itigil Lahat</button>
+    </div>
+    
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Bilang</th>
+                    <th>Kasabihan</th>
+                    <th>Imahe</th>
+                    <th>Boses</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="quote-text" data-voice="female">Marami pa namang isda sa dagat. Kung hindi mag-work ang isa damihin mo na jowa mo.</td>
+                    <td><img src="https://picsum.photos/seed/fish2026/100/100.jpg" alt="Isda sa dagat" class="quote-image"></td>
+                    <td><span class="voice-indicator female-voice">Babae</span></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="quote-text" data-voice="male">Kung magiging loyal ako hanggang friends lang pero walang commitment.</td>
+                    <td><img src="https://picsum.photos/seed/friends2026/100/100.jpg" alt="Friends" class="quote-image"></td>
+                    <td><span class="voice-indicator male-voice">Lalaki</span></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="quote-text" data-voice="female">Sila maghabol kaysa ako maghabol.</td>
+                    <td><img src="https://picsum.photos/seed/chase2026/100/100.jpg" alt="Chase" class="quote-image"></td>
+                    <td><span class="voice-indicator female-voice">Babae</span></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td class="quote-text" data-voice="male">Makipagkaibigan ka lang sa mga single.</td>
+                    <td><img src="https://picsum.photos/seed/single2026/100/100.jpg" alt="Single" class="quote-image"></td>
+                    <td><span class="voice-indicator male-voice">Lalaki</span></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td class="quote-text" data-voice="female">Basta single safe.</td>
+                    <td><img src="https://picsum.photos/seed/safe2026/100/100.jpg" alt="Safe" class="quote-image"></td>
+                    <td><span class="voice-indicator female-voice">Babae</span></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td class="quote-text" data-voice="male">Gawing syang tanga. Wag magsabi ng I love you sa may boyfriend na.</td>
+                    <td><img src="https://picsum.photos/seed/tanga2026/100/100.jpg" alt="Tanga" class="quote-image"></td>
+                    <td><span class="voice-indicator male-voice">Lalaki</span></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td class="quote-text" data-voice="female">Kapag may kawawang isla si ex tanga hindi si third party.</td>
+                    <td><img src="https://picsum.photos/seed/ex2026/100/100.jpg" alt="Ex" class="quote-image"></td>
+                    <td><span class="voice-indicator female-voice">Babae</span></td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td class="quote-text" data-voice="male">Sabit harang delikado hanap na iba ok nayun para hindi mukhang tanga.</td>
+                    <td><img src="https://picsum.photos/seed/harang2026/100/100.jpg" alt="Harang" class="quote-image"></td>
+                    <td><span class="voice-indicator male-voice">Lalaki</span></td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td class="quote-text" data-voice="female">Best friends tayo diba. Sila nayun lahat sila akin.</td>
+                    <td><img src="https://picsum.photos/seed/bestfriends2026/100/100.jpg" alt="Best Friends" class="quote-image"></td>
+                    <td><span class="voice-indicator female-voice">Babae</span></td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td class="quote-text" data-voice="male">Kapag may harang no way focus kayo lahat sakin para hindi tayo mag-away.</td>
+                    <td><img src="https://picsum.photos/seed/focus2026/100/100.jpg" alt="Focus" class="quote-image"></td>
+                    <td><span class="voice-indicator male-voice">Lalaki</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="notification" id="notification">
+        <p id="notificationText">Nagpe-play ng kasabihan...</p>
+    </div>
+    
+    <footer>
+        <p>© 2026 Third Party Love Quotes. Lahat ng karapatan ay reserbado.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const quoteTexts = document.querySelectorAll('.quote-text');
+            const notification = document.getElementById('notification');
+            const notificationText = document.getElementById('notificationText');
+            const playAllBtn = document.getElementById('playAll');
+            const playAllMaleBtn = document.getElementById('playAllMale');
+            const stopAllBtn = document.getElementById('stopAll');
+            
+            let currentSpeech = null;
+            let isPlayingAll = false;
+            let currentQuoteIndex = 0;
+            
+            // Function to show notification
+            function showNotification(message) {
+                notificationText.textContent = message;
+                notification.classList.add('show');
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 3000);
+            }
+            
+            // Function to speak text
+            function speakText(text, voiceType) {
+                // Cancel any ongoing speech
+                if (window.speechSynthesis) {
+                    window.speechSynthesis.cancel();
+                }
+                
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    
+                    // Set language to Filipino
+                    utterance.lang = 'fil-PH';
+                    
+                    // Get available voices
+                    const voices = window.speechSynthesis.getVoices();
+                    
+                    // Find a Filipino voice if available, otherwise use English
+                    let selectedVoice = null;
+                    
+                    if (voiceType === 'female') {
+                        // Try to find a female voice
+                        selectedVoice = voices.find(voice => 
+                            voice.name.includes('female') || 
+                            voice.name.includes('woman') || 
+                            voice.name.includes('Filipino')
+                        );
+                    } else {
+                        // Try to find a male voice
+                        selectedVoice = voices.find(voice => 
+                            voice.name.includes('male') || 
+                            voice.name.includes('man') || 
+                            voice.name.includes('Filipino')
+                        );
+                    }
+                    
+                    // If no specific voice found, use the default
+                    if (selectedVoice) {
+                        utterance.voice = selectedVoice;
+                    }
+                    
+                    // Set speech rate and pitch
+                    utterance.rate = 0.9;
+                    utterance.pitch = voiceType === 'female' ? 1.1 : 0.9;
+                    
+                    // Speak the text
+                    window.speechSynthesis.speak(utterance);
+                    currentSpeech = utterance;
+                    
+                    // Show notification
+                    showNotification(`Nagpe-play ng kasabihan gamit ang boses na ${voiceType === 'female' ? 'babae' : 'lalaki'}...`);
+                    
+                    // Handle end of speech
+                    utterance.onend = function() {
+                        if (isPlayingAll) {
+                            currentQuoteIndex++;
+                            if (currentQuoteIndex < quoteTexts.length) {
+                                setTimeout(() => {
+                                    const nextQuote = quoteTexts[currentQuoteIndex];
+                                    const nextVoiceType = nextQuote.getAttribute('data-voice');
+                                    speakText(nextQuote.textContent, nextVoiceType);
+                                }, 1000);
+                            } else {
+                                isPlayingAll = false;
+                                currentQuoteIndex = 0;
+                                showNotification("Natapos na ang pagpe-play ng lahat ng kasabihan.");
+                            }
+                        }
+                    };
+                } else {
+                    showNotification("Hindi suportado ang text-to-speech sa iyong browser.");
+                }
+            }
+            
+            // Add click event to each quote text
+            quoteTexts.forEach(quoteText => {
+                quoteText.addEventListener('click', function() {
+                    const text = this.textContent;
+                    const voiceType = this.getAttribute('data-voice');
+                    speakText(text, voiceType);
+                });
+            });
+            
+            // Play all with female voice
+            playAllBtn.addEventListener('click', function() {
+                if (isPlayingAll) return;
+                
+                isPlayingAll = true;
+                currentQuoteIndex = 0;
+                const firstQuote = quoteTexts[currentQuoteIndex];
+                speakText(firstQuote.textContent, 'female');
+            });
+            
+            // Play all with male voice
+            playAllMaleBtn.addEventListener('click', function() {
+                if (isPlayingAll) return;
+                
+                isPlayingAll = true;
+                currentQuoteIndex = 0;
+                const firstQuote = quoteTexts[currentQuoteIndex];
+                speakText(firstQuote.textContent, 'male');
+            });
+            
+            // Stop all speech
+            stopAllBtn.addEventListener('click', function() {
+                if (window.speechSynthesis) {
+                    window.speechSynthesis.cancel();
+                }
+                isPlayingAll = false;
+                currentQuoteIndex = 0;
+                showNotification("Inihinto ang pagpe-play ng mga kasabihan.");
+            });
+            
+            // Load voices
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.getVoices();
+                
+                // Some browsers need this event to load voices
+                if (speechSynthesis.onvoiceschanged !== undefined) {
+                    speechSynthesis.onvoiceschanged = function() {
+                        window.speechSynthesis.getVoices();
+                    };
+                }
+            }
+        });
+    </script>
+</body>
+</html>
